@@ -64,6 +64,6 @@ MIT, vedi [LICENSE](LICENSE). Gli header in `include/` vengono da OpenJDK e mant
 
 ## Contatti
 
-by @9u70 on discord, [entra nel server](https://discord.gg/FmuA6Gy36y).
+Il progetto originale appartiene a @9u70 su discord questa versione per macos e un rework fatto da @looseBypass su discord. Per maggiori info [entra nel server](https://discord.gg/FmuA6Gy36y). 
 
 Progetto indipendente, non affiliato a CoralMC, Mojang o Microsoft.
